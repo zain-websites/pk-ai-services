@@ -1,4 +1,4 @@
-# RozAI
+# AI Services Pakistan
 
 Pakistani businesses ke liye Roman Urdu AI automation: WhatsApp replies, lead follow-up, UGC ad videos aur AI images. Free time-bachat calculator try karein.
 
